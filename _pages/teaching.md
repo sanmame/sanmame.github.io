@@ -4,11 +4,21 @@ permalink: /teaching/
 title: teaching
 description: courses taught
 nav: true
-nav_order: 6
+nav_order: 4
 ---
+<style>
+.borderless-table,
+.borderless-table th,
+.borderless-table td,
+.borderless-table tr {
+  border: none !important;
+  box-shadow: none !important;
+}
+</style>
+
 
 <h3>Universitat de les Illes Balears</h3>
-<table style="width:100%">
+<table class="borderless-table" style="width:100%">
   <tbody>
     <tr>
       <td style="vertical-align:top; width:10%">2025-2026</td>
@@ -52,7 +62,7 @@ nav_order: 6
 <br>
 
 <h3>Universitat de València</h3>
-<table style="width:100%">
+<table class="borderless-table" style="width:100%">
   <tbody>
     <tr>
       <td style="vertical-align:top; width:10%">2021-2022</td>
@@ -91,7 +101,7 @@ nav_order: 6
 
 <h3>Universidad Complutense de Madrid</h3>
 
-<table style="width:100%">
+<table class="borderless-table" style="width:100%">
   <tbody>
     <tr>
       <td style="vertical-align:top; width:10%">2018-2019</td>

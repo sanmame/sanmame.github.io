@@ -6,6 +6,7 @@ description: courses taught
 nav: true
 nav_order: 4
 ---
+
 <style>
 .borderless-table,
 .borderless-table th,
@@ -15,7 +16,6 @@ nav_order: 4
   box-shadow: none !important;
 }
 </style>
-
 
 <h3>Universitat de les Illes Balears</h3>
 <table class="borderless-table" style="width:100%">

@@ -9,12 +9,12 @@ profile:
   image: MSMasia2.jpg
   image_circular: true # crops the image to make it circular
   more_info: >
-      <p style="font-family: var(--global-font-family, inherit); font-size: 0.75rem; line-height: 1.4; text-align: center;">
-      Dep. de Filologia Espanyola, Moderna i Clàssica <br>
-      Universitat de les Illes Balears <br>
-      Cra. de Valldemossa, km 7.5 <br>
-      E-07122 Palma
-      </p>
+    <p style="font-family: var(--global-font-family, inherit); font-size: 0.75rem; line-height: 1.4; text-align: center;">
+    Dep. de Filologia Espanyola, Moderna i Clàssica <br>
+    Universitat de les Illes Balears <br>
+    Cra. de Valldemossa, km 7.5 <br>
+    E-07122 Palma
+    </p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
@@ -25,8 +25,8 @@ announcements:
   limit: 5 # leave blank to include all the news in the `_news` folder
 latest_posts:
   enabled: false
-
 ---
+
 <style>
 .profile {
   margin-left: 30px !important;

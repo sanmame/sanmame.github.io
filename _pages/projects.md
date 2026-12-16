@@ -6,6 +6,7 @@ description: participation in funded research projects
 nav: true
 nav_order: 2
 ---
+
 <style>
 .borderless-table,
 .borderless-table th,
@@ -15,7 +16,6 @@ nav_order: 2
   box-shadow: none !important;
 }
 </style>
-
 
 <h3>present</h3>
 <table class="borderless-table" style="width:100%">
@@ -43,7 +43,6 @@ nav_order: 2
     </tr>
   </tbody>
 </table>
-
 
 <br>
 

@@ -9,11 +9,12 @@ profile:
   image: MSMasia2.jpg
   image_circular: true # crops the image to make it circular
   more_info: >
-      <p>
-      Dep. de Filologia Espanyola, Moderna i Clàssica <br>
-      Universitat de les Illes Balears <br>
-      Cra. de Valldemossa, km 7.5 <br> E-07122 Palma
-      </p>
+    <p style="font-family: var(--global-font-family, inherit); font-size: 0.75rem; line-height: 1.4; text-align: center;">
+    Dep. de Filologia Espanyola, Moderna i Clàssica <br>
+    Universitat de les Illes Balears <br>
+    Cra. de Valldemossa, km 7.5 <br>
+    E-07122 Palma
+    </p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
@@ -22,8 +23,15 @@ announcements:
   enabled: true # includes a list of news items
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
   limit: 5 # leave blank to include all the news in the `_news` folder
-
+latest_posts:
+  enabled: false
 ---
+
+<style>
+.profile {
+  margin-left: 30px !important;
+}
+</style>
 <p align="justify">  
   I am a linguist. I work as an associate professor at the <a href="https://www.uib.cat/lauib/Govern-i-organitzacio/estructura/Departaments/dfe/" target="_blank" rel="noopener noreferrer">department of Spanish, Modern and Classical Languages</a> of the <a href="https://www.uib.eu/" target="_blank" rel="noopener noreferrer">Universitat de les Illes Balears</a>. My research focuses on natural language meaning from a formal and experimental perspective. In particular, I work on evaluative meaning, modification and the development of referentiality. I am a member of the <a href="https://www.uib.eu/research/structures/groups/grup/BASLA/equip/index.html" target="_blank" rel="noopener noreferrer">Bilingualism and Spanish Language Acquisition</a> research group and the <a href="https://gresib.uib.cat/" target="_blank" rel="noopener noreferrer">Grup de Recerca Sociolingüística de les Illes Balears (GRESIB)</a> at UIB.
 </p>

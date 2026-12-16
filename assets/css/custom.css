@@ -1,0 +1,10 @@
+/* Original light-blue accent color */
+html[data-theme="light"] {
+  --global-theme-color: #2698ba;
+}
+
+/* Navigation links on hover */
+html[data-theme="light"] .navbar .nav-link:hover,
+html[data-theme="light"] .navbar .nav-link:focus {
+  color: #2698ba !important;
+}

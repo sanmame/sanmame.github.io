@@ -7,4 +7,4 @@ overrides:
     upstream_path: _includes/head.liquid
     upstream_sha256: 4e49d3921c880e78cab0158eeca453794c97f5ba26d0f494695fa793e56303a6
     local_sha256: eedd7ee1548b450ed27a80271630e15f0fdba0e27197d2d42b16204a6be63f95
-    acknowledged_at: '2026-12-16'
+    acknowledged_at: "2026-12-16"
